@@ -1,0 +1,32 @@
+[tool.poetry]
+name = "widerspruch"
+version = "0.1.0"
+description = "Widerspruch: RAG + Fine-Tuning System für deutsche Verwaltungsbescheide"
+authors = ["Widerspruch Dev <dev@example.com>"]
+license = "MIT"
+
+[tool.poetry.dependencies]
+python = "^3.11"
+httpx = "^0.24.1"
+aiohttp = "^3.8.4"
+beautifulsoup4 = "^4.12.2"
+lxml = "^4.9.3"
+pdfplumber = "^0.8.0"
+langchain = "^0.0.400"
+langchain-community = "^0.0.60"
+chromadb = "^0.4.2"
+sentence-transformers = "^2.2.2"
+simhash = "^1.0.2"
+datasets = "^2.12.0"
+huggingface-hub = "^0.18.0"
+fastapi = "^0.95.0"
+uvicorn = {extras = ["standard"], version = "^0.22.0"}
+openai = "^1.9.0"
+
+[tool.poetry.dev-dependencies]
+pytest = "^7.4.0"
+ruff = "^0.12.0"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
